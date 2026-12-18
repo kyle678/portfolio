@@ -176,16 +176,6 @@ const projects: Project[] = [
     repo: "https://github.com/kyle678/SecureFileVault",
   },
   {
-    title: "Gamers Unite",
-    subtitle: "Live at gamersunite.us · 2026",
-    desc: "Matchmaking for games that don't have it. Players form parties with game, mode, region, and skill parameters; the moment a party fills, a Discord bot spins up a private voice channel locked to its members and DMs everyone the link. Discord-only auth, mutual blocking and reporting for community safety, and a background sweeper that reaps expired parties and channels.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "Discord API"],
-    icon: "gamepad",
-    accent: "#F59E0B",
-    repo: "https://github.com/kyle678-labs/GamersUnite",
-    live: "https://gamersunite.us",
-  },
-  {
     title: "LED-Flux",
     subtitle: "Personal Project",
     desc: "Real-time control system for 1,500-pixel WS2812B LED strips: a React web UI, Flask REST API, and Python render engine on Raspberry Pi communicating over UDP so HTTP latency can never stall the render loop. Includes a scene builder persisted to SQLite and a pytest suite that stubs the Pi hardware.",
