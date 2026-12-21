@@ -160,7 +160,7 @@ const projects: Project[] = [
   {
     title: "GridSAFE",
     subtitle: "Senior Capstone · Aug 2025 – May 2026",
-    desc: "AI-based anomaly detection for power-grid networks. Built a simulated grid network to generate realistic traffic and anomaly data, then trained an XGBoost model that caught 80% of anomalies — flagging faults and intrusions on critical infrastructure. Delivered with a 5-person multidisciplinary team.",
+    desc: "AI-based anomaly detection for power-grid networks. Built a simulated grid network to generate realistic traffic and anomaly data, then trained an XGBoost model that reached ~80% accuracy detecting faults and intrusions in simulation. Delivered with a 5-person multidisciplinary team.",
     tech: ["Python", "XGBoost", "Machine Learning", "Networking"],
     icon: "shield",
     accent: "#F43F5E",
