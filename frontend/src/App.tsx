@@ -149,6 +149,15 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Game Library Manager",
+    subtitle: "Personal Project · Nov 2026 – Present",
+    desc: "Windows game launcher in Electron that combines Steam, emulator, and other installed games into one library, with a plugin system of 15+ extensions. Includes LAN game streaming over WebRTC: the host captures only the game window and sound, sends keyboard and mouse input over data channels, and passes controllers through as virtual Xbox 360 / DualShock 4 devices via a C# helper. Pairing uses X25519 key exchange, a scrypt-stretched PIN, HKDF-derived keys, and AES-256-GCM framing. Adaptive quality control checks packet loss and round-trip time every second and steps resolution, frame rate, and bitrate up or down. Phones can stream from any browser after QR-code pairing.",
+    tech: ["Electron", "Node.js", "WebRTC", "C#", "Applied Cryptography"],
+    icon: "gamepad",
+    accent: "#F43F5E",
+    repo: "https://github.com/kyle678/Game-Library-Manager",
+  },
+  {
     title: "GridSAFE",
     subtitle: "Senior Capstone · Aug 2025 – May 2026",
     desc: "AI-based anomaly detection for power-grid networks. Built a simulated grid network to generate realistic traffic and anomaly data, then trained an XGBoost model that caught 80% of anomalies — flagging faults and intrusions on critical infrastructure. Delivered with a 5-person multidisciplinary team.",
@@ -431,7 +440,7 @@ export default function App() {
           <span style={{ fontWeight: 700 }}>K·T·M</span>
           <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
             <span style={{ color: C.mute, whiteSpace: "nowrap" }}>
-              <span style={{ color: C.teal }}>●</span> OPEN TO WORK — JULY 2026
+              <span style={{ color: C.teal }}>●</span> OPEN TO WORK
             </span>
             <div className="themeswitch" role="group" aria-label="Color theme">
               {THEME_ORDER.map((t) => (
@@ -451,7 +460,7 @@ export default function App() {
         {/* ── MASTHEAD ── */}
         <header style={{ padding: "56px 0 44px", borderBottom: `1px solid ${C.line}`, display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "20px" }}>
           <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "0.75rem", color: C.faint, letterSpacing: "2px" }}>
-            PORTFOLIO / No. 2026 — AMES, IOWA
+            PORTFOLIO / No. 2026 — NAPERVILLE, IL
             <span style={{ opacity: blink ? 1 : 0, color: C.red }}> ▍</span>
           </div>
           <h1 style={{ margin: 0, fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(3rem, 10vw, 6rem)", fontWeight: 700, lineHeight: 0.95, letterSpacing: "-2.5px" }}>
