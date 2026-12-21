@@ -168,12 +168,11 @@ const projects: Project[] = [
   {
     title: "Wiki-Guesser",
     subtitle: "Personal Project · 2026",
-    desc: "Multiplayer Wikipedia guessing game — a mystery image or blanked-out article opening appears and players race to name the topic. Node + Express + Socket.IO with SQLite, featuring Elo-rated matchmaking across two ladders, private rooms for up to 8 friends, three daily solo puzzles, and Google/Discord OAuth. Answers and scoring stay server-side so the round can't be peeked at in the browser. Deployed to AWS with Terraform: EC2 behind Caddy for TLS, secrets in SSM, snapshots via DLM, and CloudWatch alarms — all covered by a ~30-file Node test suite.",
+    desc: "Multiplayer Wikipedia guessing game — a mystery image or blanked-out article opening appears and players race to name the topic. Node + Express + Socket.IO with SQLite, featuring Elo-rated matchmaking across two ladders, private rooms for up to 8 friends, three daily solo puzzles, and Google/Discord OAuth. Answers and scoring stay server-side so the round can't be peeked at in the browser. Was deployed to AWS with Terraform: EC2 behind Caddy for TLS, secrets in SSM, snapshots via DLM, and CloudWatch alarms — all covered by a ~30-file Node test suite.",
     tech: ["Node.js", "Socket.IO", "Express", "SQLite", "Terraform", "AWS"],
     icon: "globe",
     accent: "#22D3EE",
     repo: "https://github.com/kyle678-labs/wiki-guesser",
-    live: "https://wiki-guesser.com",
   },
   {
     title: "Secure Vault",
@@ -281,9 +280,9 @@ const building = [
 
 const links = [
   { label: "GitHub", href: "https://github.com/kyle678", tag: "GH" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/kyle-maloney-3641501b9", tag: "IN" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/thekyle678", tag: "IN" },
   { label: "Resume", target: "_blank", href: "Kyle_Maloney_Resume.pdf", tag: "PDF" },
-  { label: "Email", href: "mailto:ktmaloney115@gmail.com", tag: "@" },
+  { label: "Email", href: "mailto:thekyle678@gmail.com", tag: "@" },
 ];
 
 function SectionHead({ index, title, note, c }: { index: string; title: string; note?: string; c: Palette }) {
