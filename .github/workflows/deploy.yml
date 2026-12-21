@@ -31,7 +31,8 @@ jobs:
 
       - name: Trigger Keel Update
         run: |
-          # Sends the specific Run ID tag to Keel's native webhook endpoint
-          curl -X POST -H "Content-Type: application/json" \
+          # Sends the specific Run ID tag to Keel's native webhook endpoint.
+          # -f fails the step on an HTTP error (e.g. a 502 when Keel is unreachable).
+          curl -fsS -X POST -H "Content-Type: application/json" \
           -d '{"name": "ghcr.io/${{ github.repository_owner }}/portfolio", "tag": "${{ github.run_id }}"}' \
           https://keel-webhook.thekyle.net/v1/webhooks/native
