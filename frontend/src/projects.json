@@ -1,0 +1,135 @@
+[
+  {
+    "title": "Game Library Manager",
+    "subtitle": "Personal Project · Nov 2026 – Present",
+    "desc": "Windows game launcher in Electron that combines Steam, emulator, and other installed games into one library, with a plugin system of 15+ extensions. Includes LAN game streaming over WebRTC: the host captures only the game window and sound, sends keyboard and mouse input over data channels, and passes controllers through as virtual Xbox 360 / DualShock 4 devices via a C# helper. Pairing uses X25519 key exchange, a scrypt-stretched PIN, HKDF-derived keys, and AES-256-GCM framing. Adaptive quality control checks packet loss and round-trip time every second and steps resolution, frame rate, and bitrate up or down. Phones can stream from any browser after QR-code pairing.",
+    "tech": [
+      "Electron",
+      "Node.js",
+      "WebRTC",
+      "C#",
+      "Applied Cryptography"
+    ],
+    "icon": "gamepad",
+    "repo": "https://github.com/kyle678/Game-Library-Manager"
+  },
+  {
+    "title": "GridSAFE",
+    "subtitle": "Senior Capstone · Aug 2025 – May 2026",
+    "desc": "AI-based anomaly detection for power-grid networks. Built a simulated grid network to generate realistic traffic and anomaly data, then trained an XGBoost model that reached ~80% accuracy detecting faults and intrusions in simulation. Delivered with a 5-person multidisciplinary team.",
+    "tech": [
+      "Python",
+      "XGBoost",
+      "Machine Learning",
+      "Networking"
+    ],
+    "icon": "shield"
+  },
+  {
+    "title": "Wiki-Guesser",
+    "subtitle": "Personal Project · 2026",
+    "desc": "Multiplayer Wikipedia guessing game — a mystery image or blanked-out article opening appears and players race to name the topic. Node + Express + Socket.IO with SQLite, featuring Elo-rated matchmaking across two ladders, private rooms for up to 8 friends, three daily solo puzzles, and Google/Discord OAuth. Answers and scoring stay server-side so the round can't be peeked at in the browser. Was deployed to AWS with Terraform: EC2 behind Caddy for TLS, secrets in SSM, snapshots via DLM, and CloudWatch alarms — all covered by a ~30-file Node test suite.",
+    "tech": [
+      "Node.js",
+      "Socket.IO",
+      "Express",
+      "SQLite",
+      "Terraform",
+      "AWS"
+    ],
+    "icon": "globe",
+    "repo": "https://github.com/kyle678-labs/wiki-guesser"
+  },
+  {
+    "title": "Secure Vault",
+    "subtitle": "Feb 2026 – May 2026",
+    "desc": "Zero-knowledge encrypted cloud storage and password manager. A cross-platform desktop app that encrypts files and filenames client-side with AES-256-GCM before upload — the server only ever stores ciphertext. Envelope encryption with PBKDF2-wrapped data keys enables atomic password rotation and Shamir's Secret Sharing recovery, plus resumable chunked sync with a crash-safe state ledger.",
+    "tech": [
+      "Electron",
+      "React",
+      "Flask",
+      "AWS S3",
+      "AES-256-GCM"
+    ],
+    "icon": "lock",
+    "repo": "https://github.com/kyle678/SecureFileVault"
+  },
+  {
+    "title": "LED-Flux",
+    "subtitle": "Personal Project",
+    "desc": "Real-time control system for 1,500-pixel WS2812B LED strips: a React web UI, Flask REST API, and Python render engine on Raspberry Pi communicating over UDP so HTTP latency can never stall the render loop. Includes a scene builder persisted to SQLite and a pytest suite that stubs the Pi hardware.",
+    "tech": [
+      "React",
+      "Flask",
+      "Raspberry Pi",
+      "UDP",
+      "SQLite"
+    ],
+    "icon": "bulb",
+    "repo": "https://github.com/kyle678/LED-Flux"
+  },
+  {
+    "title": "Desktop Sticky Notes",
+    "subtitle": "Personal Project · 2026",
+    "desc": "Windows sticky-notes app in C# (.NET 8, WPF) that lives in the system tray and summons notes with global hotkeys. Rich text and image paste, note groups with per-workspace show/hide, a Notes Manager with 7-day recovery for deleted notes, continuous autosave, and one-click auto-updates from GitHub Releases via an Inno Setup installer.",
+    "tech": [
+      "C#",
+      ".NET 8",
+      "WPF",
+      "Inno Setup"
+    ],
+    "icon": "note",
+    "repo": "https://github.com/kyle678/desktopStickyNotes"
+  },
+  {
+    "title": "openMouseKeyboard",
+    "subtitle": "Personal Project · 2026",
+    "desc": "Software KVM switch for Windows, written in Rust: share one mouse and keyboard between two PCs over the LAN — no extra hardware, no cloud. Low-level input hooks capture events and stream them over TCP as relative deltas, UDP broadcast auto-discovers the other machine, and pushing the cursor past the screen edge hands control across. Includes bidirectional clipboard sync and a tray-icon UI in a single ~1 MB executable.",
+    "tech": [
+      "Rust",
+      "Windows API",
+      "TCP/UDP",
+      "Systems Programming"
+    ],
+    "icon": "mouse",
+    "repo": "https://github.com/kyle678/openMouseKeyboard"
+  },
+  {
+    "title": "Self-Hosted Homelab",
+    "subtitle": "Dec 2023 – Present",
+    "desc": "Self-managed MicroK8s (Kubernetes) cluster on Linux hosting a media server, NAS, photo management, and public websites — including this one. GitHub Actions + Keel CI/CD roll out updates on every push; Cloudflare Tunnel provides public DNS, proxying, and TLS with no open inbound ports; Grafana and Prometheus monitor cluster health.",
+    "tech": [
+      "Kubernetes",
+      "GitHub Actions",
+      "Cloudflare Tunnel",
+      "Grafana",
+      "Prometheus"
+    ],
+    "icon": "server"
+  },
+  {
+    "title": "Personal Journal",
+    "subtitle": "Personal Project · 2026",
+    "desc": "Password-protected journal app with a React frontend, Flask backend, and SQLite storage. Markdown entries autosave as you type and are searchable by title and content. Auth uses a scrypt-hashed password, HttpOnly session cookies, and a per-IP lockout after repeated failed attempts.",
+    "tech": [
+      "React",
+      "Flask",
+      "SQLite",
+      "scrypt"
+    ],
+    "icon": "book",
+    "repo": "https://github.com/kyle678-labs/personal-journal"
+  },
+  {
+    "title": "AES",
+    "subtitle": "Personal Project",
+    "desc": "Advanced Encryption Standard implementation in C, built to the NIST FIPS 197 specification. Supports 128, 192, and 256-bit keys and can encrypt and decrypt any file type.",
+    "tech": [
+      "C",
+      "Cryptography",
+      "NIST FIPS 197"
+    ],
+    "icon": "key",
+    "repo": "https://github.com/kyle678/AES"
+  }
+]
