@@ -118,6 +118,14 @@ const icons: Record<IconName, ReactNode> = {
   ),
   moon: <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" />,
   play: <path d="M6 3l14 9-14 9z" />,
+  grid: (
+    <>
+      <rect x="3" y="3" width="7" height="7" rx="1" />
+      <rect x="14" y="3" width="7" height="7" rx="1" />
+      <rect x="3" y="14" width="7" height="7" rx="1" />
+      <rect x="14" y="14" width="7" height="7" rx="1" />
+    </>
+  ),
 };
 
 function Icon({ name, color, size = 22 }: { name: IconName; color: string; size?: number }) {
@@ -173,7 +181,11 @@ const timeline = [
   },
 ];
 
-const building = [
+const building: { topic: string; detail: string; repo?: string }[] = [
+  {
+    topic: "Local AI Agent",
+    detail: "A backend that runs coding tasks with a locally hosted model inside an isolated virtual machine. Built with FastAPI, LangGraph and PostgreSQL, it streams live progress and picks tasks up again after a server restart. A C# desktop app submits tasks and shows the code changes for review.",
+  },
   {
     topic: "Discord Manager",
     detail: "A discord.js bot that receives GitHub webhooks over HTTP and posts CI results, pushes, and releases to a Discord channel as rich embeds — it powers the build notifications for this site.",
@@ -389,11 +401,11 @@ export default function App() {
         {/* ── PROJECTS ── */}
         <section style={{ paddingTop: "64px" }}>
           <SectionHead index="01" title="Selected Work" note={`${projects.length} ENTRIES`} c={C} />
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "1px", background: C.line, border: `1px solid ${C.line}` }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "1px", border: `1px solid ${C.line}` }}>
             {projects.map((p, i) => {
               const edge = i % 2 === 0 ? C.red : C.teal;
               return (
-                <div key={i} className="entry" style={{ "--edge": edge, border: "none" } as CSSProperties}>
+                <div key={i} className="entry" style={{ "--edge": edge, border: "none", boxShadow: `0 0 0 1px ${C.line}` } as CSSProperties}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "12px" }}>
                     <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "0.72rem", fontWeight: 700, color: edge, letterSpacing: "1px" }}>
                       P-{String(i + 1).padStart(2, "0")}

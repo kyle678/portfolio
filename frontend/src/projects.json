@@ -39,6 +39,19 @@
     "icon": "shield"
   },
   {
+    "title": "Hub Overlay",
+    "subtitle": "Personal Project · Dec 2026 – Present",
+    "desc": "Desktop overlay for Windows, opened with a keyboard shortcut, that puts daily tools on one screen. Cards show Kubernetes cluster and node health with metrics from Prometheus, a built-in terminal, a file browser, calendars, media and a chat with a locally hosted AI model. Tabs and cards can be arranged freely, and websites run inside cards with separate browser profiles.",
+    "tech": [
+      "C#",
+      ".NET 10",
+      "WPF",
+      "WebView2",
+      "Kubernetes"
+    ],
+    "icon": "grid"
+  },
+  {
     "title": "Game Hibernate",
     "subtitle": "Experiment · Dec 2026",
     "desc": "Saves a whole running Windows game to disk, closes it, and brings it back at the same moment later, like a save state in an emulator. A C++ layer loaded before the game tracks its memory, threads, handles, files, sound and Direct3D 11 objects, then rebuilds them in a new process. Earlier builds brought Hollow Knight and Stray back after a Windows restart; the current build has been tried with one game, at its opening screens. Works with a few 64-bit Direct3D 11 games on the one PC tested, and refuses games where it finds anti-cheat.",
