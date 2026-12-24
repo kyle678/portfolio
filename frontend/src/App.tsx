@@ -186,11 +186,6 @@ const building: { topic: string; detail: string; repo?: string }[] = [
     topic: "Local AI Agent",
     detail: "A backend that runs coding tasks with a locally hosted model inside an isolated virtual machine. Built with FastAPI, LangGraph and PostgreSQL, it streams live progress and picks tasks up again after a server restart. A C# desktop app submits tasks and shows the code changes for review.",
   },
-  {
-    topic: "Discord Manager",
-    detail: "A discord.js bot that receives GitHub webhooks over HTTP and posts CI results, pushes, and releases to a Discord channel as rich embeds — it powers the build notifications for this site.",
-    repo: "https://github.com/kyle678-labs/discordManager",
-  },
 ];
 
 const links = [
