@@ -123,7 +123,7 @@
   {
     "title": "Jellyfin Desktop Fork",
     "subtitle": "Unofficial Open-Source Fork · Dec 2026",
-    "desc": "Adds a Rendering GPU setting to the Jellyfin media client on Windows, so it can run on an integrated GPU while the main monitor is on another one, a setup that crashed the official client. Works by switching the app to Mesa's OpenGL-on-Direct3D 12 driver. A GitHub Actions workflow checks the official project daily, reapplies the changes and publishes a release only if the build succeeds.",
+    "desc": "Adds a Rendering GPU setting to the Jellyfin media client on Windows, so it can run on an integrated GPU while the main monitor is on another one. Forcing this through Windows settings crashed the official client; the fork switches the app to Mesa's OpenGL-on-Direct3D 12 driver. A GitHub Actions workflow checks the official project daily, reapplies the changes and publishes a release only if the build succeeds.",
     "tech": [
       "C++",
       "Qt",
