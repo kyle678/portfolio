@@ -116,6 +116,8 @@ const icons: Record<IconName, ReactNode> = {
       <circle cx="16.5" cy="7.5" r=".5" />
     </>
   ),
+  moon: <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" />,
+  play: <path d="M6 3l14 9-14 9z" />,
 };
 
 function Icon({ name, color, size = 22 }: { name: IconName; color: string; size?: number }) {

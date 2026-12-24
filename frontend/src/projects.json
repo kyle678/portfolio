@@ -2,7 +2,7 @@
   {
     "title": "Game Library Manager",
     "subtitle": "Personal Project · Nov 2026 – Present",
-    "desc": "Windows game launcher in Electron that combines Steam, emulator, and other installed games into one library, with a plugin system of 15+ extensions. Includes LAN game streaming over WebRTC: the host captures only the game window and sound, sends keyboard and mouse input over data channels, and passes controllers through as virtual Xbox 360 / DualShock 4 devices via a C# helper. Pairing uses X25519 key exchange, a scrypt-stretched PIN, HKDF-derived keys, and AES-256-GCM framing. Adaptive quality control checks packet loss and round-trip time every second and steps resolution, frame rate, and bitrate up or down. Phones can stream from any browser after QR-code pairing.",
+    "desc": "Windows game launcher that brings Steam, Epic, emulator and other installed games into one library, including games you own but haven't installed. 18 bundled extensions add mod management, save backups, an in-game overlay and more. Games stream over the home network to another PC or a phone's browser using WebRTC: only the game window and sound are captured, quality adapts to packet loss and round-trip time, and controllers appear on the host as virtual Xbox 360 / DualShock 4 devices through a C# helper. Pairing uses X25519 key exchange, a scrypt-stretched PIN, HKDF-derived keys and AES-256-GCM. Released on GitHub, with updates checked against their published checksum.",
     "tech": [
       "Electron",
       "Node.js",
@@ -12,6 +12,19 @@
     ],
     "icon": "gamepad",
     "repo": "https://github.com/kyle678/Game-Library-Manager"
+  },
+  {
+    "title": "Self-Hosted Homelab",
+    "subtitle": "Dec 2023 – Present",
+    "desc": "Self-managed MicroK8s (Kubernetes) cluster on Linux hosting a media server, NAS, photo management, and public websites — including this one. GitHub Actions + Keel CI/CD roll out updates on every push; Cloudflare Tunnel provides public DNS, proxying, and TLS with no open inbound ports; Grafana and Prometheus monitor cluster health.",
+    "tech": [
+      "Kubernetes",
+      "GitHub Actions",
+      "Cloudflare Tunnel",
+      "Grafana",
+      "Prometheus"
+    ],
+    "icon": "server"
   },
   {
     "title": "GridSAFE",
@@ -24,6 +37,19 @@
       "Networking"
     ],
     "icon": "shield"
+  },
+  {
+    "title": "Game Hibernate",
+    "subtitle": "Experiment · Dec 2026",
+    "desc": "Saves a whole running Windows game to disk, closes it, and brings it back at the same moment later, like a save state in an emulator. A C++ layer loaded before the game tracks its memory, threads, handles, files, sound and Direct3D 11 objects, then rebuilds them in a new process. Earlier builds brought Hollow Knight and Stray back after a Windows restart; the current build has been tried with one game, at its opening screens. Works with a few 64-bit Direct3D 11 games on the one PC tested, and refuses games where it finds anti-cheat.",
+    "tech": [
+      "C++",
+      "Windows API",
+      "Direct3D 11",
+      "Node.js"
+    ],
+    "icon": "moon",
+    "repo": "https://github.com/kyle678/game-hibernate"
   },
   {
     "title": "Wiki-Guesser",
@@ -95,17 +121,17 @@
     "repo": "https://github.com/kyle678/openMouseKeyboard"
   },
   {
-    "title": "Self-Hosted Homelab",
-    "subtitle": "Dec 2023 – Present",
-    "desc": "Self-managed MicroK8s (Kubernetes) cluster on Linux hosting a media server, NAS, photo management, and public websites — including this one. GitHub Actions + Keel CI/CD roll out updates on every push; Cloudflare Tunnel provides public DNS, proxying, and TLS with no open inbound ports; Grafana and Prometheus monitor cluster health.",
+    "title": "Jellyfin Desktop Fork",
+    "subtitle": "Unofficial Open-Source Fork · Dec 2026",
+    "desc": "Adds a Rendering GPU setting to the Jellyfin media client on Windows, so it can run on an integrated GPU while the main monitor is on another one, a setup that crashed the official client. Works by switching the app to Mesa's OpenGL-on-Direct3D 12 driver. A GitHub Actions workflow checks the official project daily, reapplies the changes and publishes a release only if the build succeeds.",
     "tech": [
-      "Kubernetes",
-      "GitHub Actions",
-      "Cloudflare Tunnel",
-      "Grafana",
-      "Prometheus"
+      "C++",
+      "Qt",
+      "OpenGL",
+      "GitHub Actions"
     ],
-    "icon": "server"
+    "icon": "play",
+    "repo": "https://github.com/kyle678/jellyfin-desktop"
   },
   {
     "title": "Personal Journal",
